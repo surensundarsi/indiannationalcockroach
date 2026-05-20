@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian National Cockroach Party</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .hero {
+            background-image: url('cockroach-poster.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .overlay {
+            background: linear-gradient(180deg, 
+                rgba(255, 140, 0, 0.75) 0%,
+                rgba(0, 128, 0, 0.65) 50%,
+                rgba(255, 20, 147, 0.6) 100%);
+        }
+
+        .cockroach-btn {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .cockroach-btn:hover {
+            transform: scale(1.15) rotate(5deg);
+            box-shadow: 0 0 40px #FF4500;
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <div class="hero min-h-screen flex items-center justify-center relative">
+        <!-- Overlay -->
+        <div class="overlay absolute inset-0"></div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <div class="mb-8">
+                <h1 class="text-6xl md:text-7xl font-black tracking-tighter text-white drop-shadow-2xl">
+                    INDIAN NATIONAL<br>
+                    <span class="text-orange-500">COCKROACH PARTY</span>
+                </h1>
+                <p class="text-2xl md:text-3xl mt-4 font-medium text-white drop-shadow-xl">
+                    हम छोटे हैं, पर काम बड़े करते हैं!
+                </p>
+            </div>
+
+            <!-- Main Button -->
+            <button onclick="joinParty()" 
+                    class="cockroach-btn mt-10 bg-gradient-to-r from-orange-500 via-green-600 to-saffron-500 hover:from-orange-600 hover:via-green-700 hover:to-orange-600 text-white text-4xl font-bold px-16 py-8 rounded-3xl border-8 border-white shadow-2xl flex items-center gap-4 mx-auto group">
+                <span class="text-5xl">🪳</span>
+                JOIN THE PARTY
+                <span class="text-5xl group-active:rotate-12 transition-transform">🇮🇳</span>
+            </button>
+
+            <p class="mt-6 text-xl text-white/90 font-medium">
+                हर कोना हमारा, भारत हमारा!
+            </p>
+        </div>
+
+        <!-- Footer Bar -->
+        <div class="absolute bottom-8 left-0 right-0 text-center">
+            <div class="inline-flex items-center gap-3 bg-black/70 backdrop-blur-md px-8 py-3 rounded-2xl border border-white/30">
+                <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+                <p class="text-sm uppercase tracking-widest">Ready to make India Roachproof?</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function joinParty() {
+            // Replace with your actual Instagram link
+            const instagramLink = "https://instagram.com/yourcockroachparty"; 
+            
+            const confirmed = confirm("🪳 Indian National Cockroach Party में स्वागत है!\n\nInstagram पर फॉलो करना चाहते हो?");
+            
+            if (confirmed) {
+                window.open(instagramLink, '_blank');
+            }
+        }
+
+        // Tailwind script already included
+        console.log("%c🪳 Indian National Cockroach Party Loaded Successfully!", "color: #FF4500; font-size: 18px; font-weight: bold");
+    </script>
+</body>
+</html>
